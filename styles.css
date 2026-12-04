@@ -960,9 +960,6 @@ ul.recommendations li {
 }
 
 /* Apply RTL to mini-research section */
-#mini-research h2,
-#mini-research .lead-text,
-#mini-research .about-description,
 #mini-research .featured-card h3,
 #mini-research .featured-card p,
 #mini-research .featured-links a {
