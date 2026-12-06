@@ -70,7 +70,6 @@ body {
 .hero {
     min-height: 100vh;
     background: linear-gradient(135deg, #1a1a2e, #16213e);
-    padding-top: 80px; /* Account for fixed navbar */
 }
 
 .hero-split {
@@ -79,7 +78,7 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 2rem;
-    min-height: calc(100vh - 80px);
+    min-height: 100vh;
     padding: 2rem;
 }
 
@@ -197,6 +196,78 @@ body {
         grid-template-columns: 1fr;
         padding: 1rem 0;
     }
+}
+
+/* Full-width cards in the hero grid */
+.quick-link-card.wide {
+    grid-column: 1 / -1;
+}
+
+/* App Playground card */
+.quick-link-card.playground {
+    background: linear-gradient(135deg, rgba(79, 172, 254, 0.18), rgba(0, 242, 254, 0.08));
+    border-color: rgba(79, 172, 254, 0.35);
+}
+
+.quick-link-card.playground:hover {
+    transform: none;
+}
+
+.playground-head {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 0.8rem;
+}
+
+.playground-head i {
+    font-size: 1.8rem;
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.playground-head h3 {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.playground-head p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.playground-apps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.playground-apps a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.playground-apps .app-en {
+    opacity: 0.65;
+    font-size: 0.8rem;
+}
+
+.playground-apps a:hover {
+    background: rgba(79, 172, 254, 0.25);
+    border-color: #4facfe;
 }
 
 /* Daily Brief strip (hero quick-links) */
@@ -557,6 +628,8 @@ footer {
 
 .hero-social {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 2rem;
     margin-top: 2rem;
 }
